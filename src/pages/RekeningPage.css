@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.page {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ✅ Background video */
+.background-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+/* ✅ Overlay transparan */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(50, 35, 20, 0.5);
+  backdrop-filter: blur(2px);
+  z-index: 1;
+}
+
+/* ✅ Judul & teks utama */
+.judul-container {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #fff;
+  margin-top: 60px;
+  padding: 0 20px;
+  animation: fadeDown 1.2s ease;
+}
+
+.judul {
+  font-family: "Great Vibes", cursive;
+  font-size: 3rem;
+  color: #f9e8d0;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+.subtext {
+  font-size: 1.05rem;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
+  color: #fff;
+  opacity: 0.9;
+}
+
+.highlight {
+  color: #f6d79c;
+  font-weight: 600;
+}
+
+/* ✅ Container kartu rekening */
+.rekening-container {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  margin: 60px 0;
+}
+
+/* ✅ Desain kartu rekening (glassmorphism) */
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 340px;
+  padding: 18px 22px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.bank-logo {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  margin-right: 15px;
+}
+
+.info {
+  flex: 1;
+  color: #fff;
+}
+
+.info h2 {
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+  font-weight: 500;
+  color: #ffe6c9;
+}
+
+.nomor {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.nama {
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+/* ✅ Tombol salin */
+.copy-btn {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.copy-btn:hover {
+  background-color: rgba(255, 255, 255, 0.6);
+  color: #3b2815;
+}
+
+/* ✅ Toast notifikasi */
+.toast {
+  position: fixed;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  z-index: 3;
+  animation: fadeInOut 1.5s ease;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* ✅ Animasi */
+@keyframes fadeInOut {
+  0% { opacity: 0; transform: translate(-50%, 20px); }
+  20% { opacity: 1; transform: translate(-50%, 0); }
+  80% { opacity: 1; transform: translate(-50%, 0); }
+  100% { opacity: 0; transform: translate(-50%, 20px); }
+}
+
+@keyframes fadeDown {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ✅ Responsif di HP */
+@media (max-width: 480px) {
+  .judul {
+    font-size: 2.3rem;
+  }
+
+  .subtext {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .card {
+    width: 90%;
+  }
+
+  .bank-logo {
+    width: 45px;
+    height: 45px;
+  }
+}

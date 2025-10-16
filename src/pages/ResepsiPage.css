@@ -1,0 +1,48 @@
+.resepsi-page {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - 60px); /* tinggi minus navbar kalau ada */
+  overflow: hidden;
+  background: black;
+}
+
+.resepsi-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  
+  object-position: center;
+}
+
+/* ICON LOCATION – responsif */
+.location-icon {
+  position: absolute;
+  top: 66%;         /* jarak dari atas */
+  left: 54%;        /* tengah horizontal */
+  transform: translateX(-50%) scale(0.8);
+
+  /* ukuran responsif tapi dibatasi */
+  font-size: 4vw;          /* lebih kecil (4% lebar layar) */
+  max-font-size: 1.5rem;   /* batas maksimal */
+  
+  color: #ff4d6d;
+  z-index: 10;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.location-icon.show {
+  opacity: 1;
+  transform: translateX(-50%) scale(1);
+}
+
+.location-icon:hover {
+  transform: translateX(-50%) scale(1.2);
+}
+
+/* kalau mau ukuran berbeda di hp kecil */
+@media (max-width: 600px) {
+  .location-icon {
+    font-size: 6vw; /* naik sedikit di hp */
+  }
+}

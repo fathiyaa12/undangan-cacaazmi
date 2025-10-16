@@ -1,0 +1,49 @@
+.couple-page {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.couple-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1; /* video di belakang */
+}
+
+/* Instagram icons */
+.instagram-links,
+.instagram-links1 {
+  position: absolute;
+  z-index: 2;
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.instagram-links.show,
+.instagram-links1.show {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.instagram-links {
+  top: 42%;
+  left: 16%;
+}
+
+.instagram-links1 {
+  top: 56%;
+  left: 15%;
+}
+
+.instagram-links img,
+.instagram-links1 img {
+  width: 8vw; /* atau 5vw */
+  max-width: 35px;
+}
+

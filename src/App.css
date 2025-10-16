@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #fff0f5;
+  scroll-behavior: smooth;
+}
+
+.invitation {
+  text-align: center;
+}
+
+.cover {
+  background: linear-gradient(135deg, #ffc0cb, #ffe4e1);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.cover h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+.cover button {
+  margin-top: 20px;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  background: #ff69b4;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.main-content {
+  padding: 2rem;
+}
+
+.section {
+  background: white;
+  margin: 1rem auto;
+  padding: 1.5rem;
+  max-width: 600px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.global-music {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  z-index: 1000;
+}
+
+.global-music button {
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  color: #d63384;
+  cursor: pointer;
+}
