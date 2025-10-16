@@ -36,11 +36,6 @@ export default function Navbar() {
         <span>Resepsi</span>
       </NavLink>
 
-      <NavLink to="/gallery" className="nav-item">
-        <FaUsers className="icon" />
-        <span>Gallery</span>
-      </NavLink>
-
       <NavLink to="/rekening" className="nav-item">
         <FaCalendarAlt className="icon" />
         <span>Rekening</span>

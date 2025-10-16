@@ -5,7 +5,6 @@ import QuotesPage from './pages/QuotesPage';
 import CouplePage from './pages/CouplePage';
 import AkadPage from './pages/AkadPage';
 import ResepsiPage from './pages/ResepsiPage';
-import GalleryPage from './pages/GalleryPage';
 import RekeningPage from './pages/RekeningPage';
 import Navbar from './components/Navbar';
 import './App.css';
@@ -60,7 +59,6 @@ export default function App() {
         <Route path="/couple" element={<CouplePage />} />
         <Route path="/akad" element={<AkadPage />} />
         <Route path="/resepsi" element={<ResepsiPage />} />
-        <Route path="/gallery" element={<GalleryPage />} />
         <Route path="/rekening" element={<RekeningPage />} />
       </Routes>
 

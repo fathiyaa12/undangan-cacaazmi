@@ -15,7 +15,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
 }
 
 /* ✅ Background video */
@@ -47,7 +47,7 @@
   z-index: 2;
   text-align: center;
   color: #fff;
-  margin-top: 60px;
+  margin-top: 70px;
   padding: 0 20px;
   animation: fadeDown 1.2s ease;
 }
@@ -82,7 +82,8 @@
   flex-direction: column;
   align-items: center;
   gap: 28px;
-  margin: 60px 0;
+  margin-top: 30px; /* ✅ Naikin sedikit */
+  margin-bottom: 100px; /* ✅ Biar ga nempel navbar */
 }
 
 /* ✅ Desain kartu rekening (glassmorphism) */
@@ -152,21 +153,21 @@
   color: #3b2815;
 }
 
-/* ✅ Toast notifikasi */
 .toast {
   position: fixed;
-  bottom: 40px;
+  bottom: 100px; /* 🔹 tadinya 40px — sekarang lebih ke atas */
   left: 50%;
   transform: translateX(-50%);
-  background: rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.25);
   backdrop-filter: blur(10px);
   color: #fff;
-  padding: 10px 20px;
-  border-radius: 10px;
-  font-size: 0.9rem;
+  padding: 10px 22px;
+  border-radius: 12px;
+  font-size: 0.95rem;
   z-index: 3;
   animation: fadeInOut 1.5s ease;
-  border: 1px solid rgba(255, 255, 255, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
 }
 
 /* ✅ Animasi */
@@ -191,6 +192,11 @@
   .subtext {
     font-size: 0.95rem;
     line-height: 1.6;
+  }
+
+  .rekening-container {
+    margin-top: 10px;
+    margin-bottom: 120px; /* ✅ tambah ruang biar tombol ga ketimpa navbar */
   }
 
   .card {
